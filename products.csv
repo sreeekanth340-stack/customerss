@@ -1,0 +1,121 @@
+ProductID,ProductName,Category,Price,StockQuantity,Supplier
+1,Portable SSD 001,Electronics,21.51,190,Delta Distributors
+2,Whiteboard 002,Office,432.55,242,Evergreen Products
+3,Charging Cable 003,Accessories,80.27,457,Crest Wholesale
+4,USB-C Hub 004,Electronics,20.13,25,BlueSky Traders
+5,Water Bottle 005,Home,294.14,346,BlueSky Traders
+6,Power Bank 006,Accessories,234.87,442,Apex Supplies
+7,Whiteboard 007,Office,294.14,307,Apex Supplies
+8,Storage Organizer 008,Home,276.89,482,Crest Wholesale
+9,Power Bank 009,Accessories,403.8,436,Crest Wholesale
+10,Pen Set 010,Office,104.45,154,Evergreen Products
+11,Desk Calendar 011,Office,53.22,261,Crest Wholesale
+12,Charging Cable 012,Accessories,310.51,246,Apex Supplies
+13,Charging Cable 013,Accessories,291.14,441,Crest Wholesale
+14,Charging Cable 014,Accessories,91.26,264,BlueSky Traders
+15,Headphones 015,Electronics,186.61,163,BlueSky Traders
+16,Portable SSD 016,Electronics,227.84,151,Crest Wholesale
+17,File Organizer 017,Office,179.62,18,Evergreen Products
+18,Storage Organizer 018,Home,329.14,113,Evergreen Products
+19,Pen Set 019,Office,232.23,432,BlueSky Traders
+20,Storage Organizer 020,Home,51.14,65,Crest Wholesale
+21,Storage Organizer 021,Home,297.26,113,Crest Wholesale
+22,Storage Organizer 022,Home,193.85,454,Crest Wholesale
+23,Charging Cable 023,Accessories,266.82,237,Apex Supplies
+24,Notebook Set 024,Office,390.95,298,Evergreen Products
+25,Webcam 025,Electronics,401.13,256,Apex Supplies
+26,Desk Calendar 026,Office,139.87,27,BlueSky Traders
+27,Water Bottle 027,Home,159.46,291,Delta Distributors
+28,Storage Organizer 028,Home,389.18,92,Apex Supplies
+29,Pen Set 029,Office,286.92,90,Crest Wholesale
+30,Wireless Mouse 030,Electronics,207.81,107,BlueSky Traders
+31,Office Chair 031,Home,355.06,399,Apex Supplies
+32,Desk Mat 032,Home,199.7,219,Delta Distributors
+33,File Organizer 033,Office,177.43,19,Evergreen Products
+34,Storage Organizer 034,Home,427.93,456,Crest Wholesale
+35,Desk Lamp 035,Home,307.12,320,BlueSky Traders
+36,Storage Organizer 036,Home,145.94,52,Delta Distributors
+37,Phone Stand 037,Accessories,36.86,23,Crest Wholesale
+38,Power Bank 038,Accessories,329.7,305,Evergreen Products
+39,Power Bank 039,Accessories,400.48,68,Crest Wholesale
+40,Pen Set 040,Office,339.55,84,Delta Distributors
+41,Mechanical Keyboard 041,Electronics,107.15,67,BlueSky Traders
+42,Headphones 042,Electronics,231.05,63,Crest Wholesale
+43,Webcam 043,Electronics,395.43,130,Evergreen Products
+44,Headphones 044,Electronics,447.65,338,Apex Supplies
+45,Wireless Mouse 045,Electronics,312.87,213,Delta Distributors
+46,Notebook Set 046,Office,249.9,242,BlueSky Traders
+47,Desk Lamp 047,Home,141.09,338,Apex Supplies
+48,Travel Adapter 048,Accessories,275.69,70,Delta Distributors
+49,Headphones 049,Electronics,325.69,60,Crest Wholesale
+50,Wireless Mouse 050,Electronics,228.0,311,BlueSky Traders
+51,Travel Adapter 051,Accessories,438.12,183,Delta Distributors
+52,Phone Stand 052,Accessories,25.42,254,BlueSky Traders
+53,Pen Set 053,Office,111.65,6,Apex Supplies
+54,Headphones 054,Electronics,303.71,76,Apex Supplies
+55,Portable SSD 055,Electronics,327.82,463,Crest Wholesale
+56,Office Chair 056,Home,444.99,151,Crest Wholesale
+57,Notebook Set 057,Office,52.12,89,Apex Supplies
+58,Charging Cable 058,Accessories,362.31,160,Delta Distributors
+59,Wireless Mouse 059,Electronics,384.25,455,Apex Supplies
+60,Mechanical Keyboard 060,Electronics,301.2,87,Crest Wholesale
+61,Power Bank 061,Accessories,430.15,137,Apex Supplies
+62,Charging Cable 062,Accessories,88.83,205,Delta Distributors
+63,Pen Set 063,Office,377.38,353,Delta Distributors
+64,Whiteboard 064,Office,57.97,356,Apex Supplies
+65,Desk Lamp 065,Home,191.88,302,Delta Distributors
+66,Whiteboard 066,Office,278.2,398,Crest Wholesale
+67,Portable SSD 067,Electronics,396.94,372,BlueSky Traders
+68,File Organizer 068,Office,57.92,210,Delta Distributors
+69,Wireless Mouse 069,Electronics,123.63,160,Apex Supplies
+70,Storage Organizer 070,Home,237.44,352,Evergreen Products
+71,Webcam 071,Electronics,300.48,127,Delta Distributors
+72,Power Bank 072,Accessories,73.71,423,Evergreen Products
+73,Wireless Mouse 073,Electronics,292.38,80,Evergreen Products
+74,File Organizer 074,Office,392.28,38,Delta Distributors
+75,Phone Stand 075,Accessories,154.26,142,Apex Supplies
+76,Desk Mat 076,Home,292.35,206,BlueSky Traders
+77,Webcam 077,Electronics,204.33,293,Delta Distributors
+78,Webcam 078,Electronics,205.6,60,Delta Distributors
+79,Wireless Mouse 079,Electronics,186.32,18,Evergreen Products
+80,Wireless Mouse 080,Electronics,357.97,493,Evergreen Products
+81,Travel Adapter 081,Accessories,256.55,335,Delta Distributors
+82,Charging Cable 082,Accessories,372.79,418,BlueSky Traders
+83,Pen Set 083,Office,255.59,317,Evergreen Products
+84,Pen Set 084,Office,324.43,58,Apex Supplies
+85,Desk Lamp 085,Home,158.88,424,Crest Wholesale
+86,Laptop Sleeve 086,Accessories,28.23,84,Delta Distributors
+87,Office Chair 087,Home,55.28,312,BlueSky Traders
+88,Desk Lamp 088,Home,419.16,201,BlueSky Traders
+89,Whiteboard 089,Office,324.82,55,Delta Distributors
+90,Portable SSD 090,Electronics,378.16,301,Apex Supplies
+91,File Organizer 091,Office,299.04,489,Evergreen Products
+92,Office Chair 092,Home,9.92,376,Apex Supplies
+93,Desk Calendar 093,Office,221.46,260,BlueSky Traders
+94,Water Bottle 094,Home,53.77,336,Evergreen Products
+95,Travel Adapter 095,Accessories,397.57,214,Evergreen Products
+96,Storage Organizer 096,Home,183.86,175,Crest Wholesale
+97,Whiteboard 097,Office,69.08,308,Evergreen Products
+98,Travel Adapter 098,Accessories,388.43,364,Evergreen Products
+99,Water Bottle 099,Home,100.69,365,Crest Wholesale
+100,Phone Stand 100,Accessories,441.75,332,BlueSky Traders
+101,Laptop Sleeve 101,Accessories,344.26,287,Delta Distributors
+102,Desk Calendar 102,Office,134.38,433,Delta Distributors
+103,Headphones 103,Electronics,55.06,195,BlueSky Traders
+104,Portable SSD 104,Electronics,33.02,136,BlueSky Traders
+105,Charging Cable 105,Accessories,72.72,31,Crest Wholesale
+106,Desk Mat 106,Home,22.28,416,Delta Distributors
+107,Headphones 107,Electronics,391.67,378,Evergreen Products
+108,Desk Mat 108,Home,179.89,261,Crest Wholesale
+109,Webcam 109,Electronics,179.3,489,Crest Wholesale
+110,Wireless Mouse 110,Electronics,336.7,103,Evergreen Products
+111,Whiteboard 111,Office,410.88,360,Crest Wholesale
+112,Water Bottle 112,Home,138.03,90,Apex Supplies
+113,Water Bottle 113,Home,332.91,61,Delta Distributors
+114,Webcam 114,Electronics,131.37,135,BlueSky Traders
+115,Desk Mat 115,Home,381.94,2,Crest Wholesale
+116,Whiteboard 116,Office,25.65,475,Crest Wholesale
+117,Portable SSD 117,Electronics,280.1,338,Crest Wholesale
+118,Desk Calendar 118,Office,251.17,37,Crest Wholesale
+119,Water Bottle 119,Home,238.11,402,Evergreen Products
+120,Office Chair 120,Home,248.04,206,Apex Supplies
